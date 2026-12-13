@@ -1,0 +1,96 @@
+{
+  "threshold": 0.22,
+  "fallback_message": "I couldn't find a confident match for that in this FAQ dataset. Try rephrasing or asking about delivery, orders, returns, refunds, payments, or support.",
+  "faqs": [
+    {
+      "id": "faq_1",
+      "intent": "delivery_time",
+      "question": "How long does standard delivery take?",
+      "answer": "Standard delivery usually takes 3 to 5 business days depending on your delivery pincode."
+    },
+    {
+      "id": "faq_2",
+      "intent": "express_delivery",
+      "question": "Do you offer express or same-day shipping?",
+      "answer": "Express shipping is available in select metro areas and typically delivers within 1 to 2 business days."
+    },
+    {
+      "id": "faq_3",
+      "intent": "shipping_charges",
+      "question": "Are there any delivery or shipping charges?",
+      "answer": "Standard shipping is free above the minimum order value; smaller orders may carry a flat shipping fee shown at checkout."
+    },
+    {
+      "id": "faq_4",
+      "intent": "track_order",
+      "question": "How can I track my order status?",
+      "answer": "Once your order is dispatched, a tracking link is sent via SMS/email and is also visible in your Orders section."
+    },
+    {
+      "id": "faq_5",
+      "intent": "change_address",
+      "question": "Can I change my delivery address after placing an order?",
+      "answer": "You can update your delivery address before the order is packed or dispatched from the warehouse."
+    },
+    {
+      "id": "faq_6",
+      "intent": "cancel_order",
+      "question": "How do I cancel an order after placing it?",
+      "answer": "You can cancel an order directly from your orders page before dispatch. Once shipped, you can decline delivery or initiate a return."
+    },
+    {
+      "id": "faq_7",
+      "intent": "return_policy",
+      "question": "What is your return and exchange policy?",
+      "answer": "You can request a return or exchange within 7 days of delivery provided the item is unused, unwashed, and in original packaging."
+    },
+    {
+      "id": "faq_8",
+      "intent": "damaged_item",
+      "question": "What should I do if I receive a damaged, defective, or wrong item?",
+      "answer": "Please share clear photos of the product and outer packaging within 48 hours of delivery so we can arrange a free replacement or full refund."
+    },
+    {
+      "id": "faq_9",
+      "intent": "refund_timeline",
+      "question": "How long does it take to receive a refund after return?",
+      "answer": "Once your returned item passes quality check, refunds are initiated within 5 to 7 business days to your original payment method."
+    },
+    {
+      "id": "faq_10",
+      "intent": "payment_methods",
+      "question": "Which payment methods are accepted?",
+      "answer": "We accept UPI, debit cards, credit cards, net banking, and Cash on Delivery (COD) on eligible orders."
+    },
+    {
+      "id": "faq_11",
+      "intent": "cod_availability",
+      "question": "Is Cash on Delivery available on all orders?",
+      "answer": "Cash on Delivery depends on order value, item category, and serviceable pincode availability at checkout."
+    },
+    {
+      "id": "faq_12",
+      "intent": "payment_failed",
+      "question": "What if my payment failed or money was deducted twice?",
+      "answer": "If an amount was deducted for a failed order, it is automatically reversed by your bank/payment provider within 3 to 5 business days."
+    },
+    {
+      "id": "faq_13",
+      "intent": "invoice_gst",
+      "question": "How can I get an invoice or GST bill for my order?",
+      "answer": "You can download your order invoice from your order details page once the item is invoiced or delivered."
+    },
+    {
+      "id": "faq_14",
+      "intent": "account_login",
+      "question": "What should I do if I am not receiving my login OTP?",
+      "answer": "Check your network signal, ensure your mobile number/email is entered correctly, wait 60 seconds, and try resending the OTP."
+    },
+    {
+      "id": "faq_15",
+      "intent": "customer_support",
+      "question": "How can I contact customer support for further help?",
+      "answer": "You can reach our support team through the Help section during business hours with your order ID ready."
+    }
+  ]
+}
